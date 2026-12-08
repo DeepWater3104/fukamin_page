@@ -6,6 +6,8 @@ draft: false
 
 2026年7月12日から17日にかけて、オーストラリア・パースで開催された第16回 International High Performance Computing Summer School（IHPCSS 2026）に、Student Participantとして参加しました。ホスト機関は Pawsey Supercomputing Research Centre などでした。
 
+理化学研究所 計算科学研究センター（R-CCS）による公式の開催報告は[こちら](https://www.r-ccs.riken.jp/outreach/schools/20260914-1/index.html)。
+
 ## 参加の動機
 
 私は現在、博士後期課程1年で計算神経科学を専門としています。脳のシミュレーションには大規模な並列計算が不可欠ですが、自分のHPCスキルはまだ発展途上でした。IHPCSSの存在は自分で調べる中で知り、「気象予報や計算流体力学のような他分野のHPCの実践的な活用事例に触れ、それを神経科学に還元したい」という思いで応募を決めました。将来的にはHPCを用いて大規模脳シミュレーションを実践したいと考えており、その第一歩として、世界中から集まる参加者の中に身を置いてみたいと思っていました。

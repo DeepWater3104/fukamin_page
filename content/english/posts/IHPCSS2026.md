@@ -6,6 +6,8 @@ draft: false
 
 From July 12 to 17, 2026, I attended the 16th International High Performance Computing Summer School (IHPCSS 2026) in Perth, Australia, as a Student Participant. The event was hosted by organizations including the Pawsey Supercomputing Research Centre.
 
+The official report from the RIKEN Center for Computational Science (R-CCS) is available [here](https://www.r-ccs.riken.jp/en/outreach/schools/20260914-1/index.html).
+
 ## Why I Applied
 
 I am a first-year Ph.D. student in computational neuroscience. Large-scale brain simulations need a lot of computing power, but my HPC skills were still growing. I found IHPCSS on my own while looking for ways to build up my skills. My main reason for applying was to see how other fields use HPC in practice, and to bring those ideas back to neuroscience. In the longer term, I want to run large-scale brain simulations using HPC, and IHPCSS felt like the right first step.
