@@ -1,0 +1,5 @@
+{{- with resources.Get (.Get 0) -}}
+<video src="{{ .RelPermalink }}" autoplay loop muted playsinline controls style="display:block;width:100%;height:auto"></video>
+{{- else -}}
+{{- errorf "video not found: %s" (.Get 0) -}}
+{{- end -}}
